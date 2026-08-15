@@ -1,0 +1,12 @@
+streamlit>=1.28.0
+pandas>=2.0.0
+numpy>=1.24.0
+plotly>=5.17.0
+scikit-learn>=1.3.0
+altair>=5.0.0
+statsmodels>=0.14.0
+# Pinned: streamlit's bundled gzip middleware (starlette_gzip_middleware.py) calls
+# GZipResponder without the `thread_minimum_size` kwarg that starlette >=1.0 made
+# mandatory, causing every gzip-compressed response to 500. Keep starlette <1.0
+# until a streamlit release fixes this upstream.
+starlette<1.0

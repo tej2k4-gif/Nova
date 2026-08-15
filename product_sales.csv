@@ -1,0 +1,9 @@
+category,subcategory,product_name,region,year,sales,profit,profit_margin,units_sold
+Electronics,Phones,Smartphone A,North,2023,1500000,300000,20.0,1200
+Electronics,Phones,Smartphone B,South,2023,900000,180000,20.0,800
+Fashion,Apparel,Tshirt X,West,2023,600000,120000,20.0,4000
+Home & Living,Kitchen,Blender Pro,East,2023,250000,50000,20.0,500
+Electronics,Phones,Smartphone A,North,2024,1800000,360000,20.0,1400
+Fashion,Apparel,Tshirt X,West,2024,750000,150000,20.0,5200
+Home & Living,Living,Throw Pillow,South,2024,120000,24000,20.0,2000
+Home & Living,Kitchen,Blender Pro,East,2024,300000,60000,20.0,650
